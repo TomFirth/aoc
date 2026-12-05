@@ -2,11 +2,8 @@ import * as fs from "fs";
 import * as readline from "readline";
 
 async function main() {
-
-  let totalPart1 = 0;
+  let totalPart1: number = 0;
   // let totalPart2 = 0;
-
-  let fuel = 0;
 
   const rl = readline.createInterface({
     input: fs.createReadStream("./1.txt"),
@@ -17,7 +14,7 @@ async function main() {
     const mass = raw.trim();
     //mass divide by 3, round down, subtract 2
     if (mass) {
-      fuel = Math.floor(mass / 3) - 2;
+      let fuel = Math.floor(mass / 3) - 2;
       totalPart1 += fuel;
     }
   }
